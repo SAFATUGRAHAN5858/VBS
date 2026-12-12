@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 11,
-    "updatedAt": "2026-12-12T19:32:24.884Z",
+    "version": 12,
+    "updatedAt": "2026-12-12T19:36:04.213Z",
     "forceReloadAt": 1795675123005,
     "display": {
       "fullBleed": true,
@@ -53,7 +53,7 @@
         }
       ],
       "grades": {
-        "term1Average": "83.3214",
+        "term1Average": "84.1346",
         "term2Average": "0.0000",
         "term1": [
           {
@@ -211,6 +211,18 @@
               }
             ],
             "score": "68.45"
+          },
+          {
+            "course": "İngilizce (4saat)",
+            "rows": [
+              {
+                "label": "Sınav",
+                "s1": "91.25",
+                "s2": "",
+                "s3": ""
+              }
+            ],
+            "score": "91.25"
           }
         ],
         "term2": []
@@ -385,6 +397,13 @@
             "score": "68,45",
             "avg": "85,41",
             "status": "down"
+          },
+          {
+            "course": "İngilizce",
+            "examNo": "1.",
+            "score": "91.25",
+            "avg": "91.25",
+            "status": "equal"
           }
         ],
         "term2": []
@@ -741,6 +760,10 @@
         ]
       },
       "notifications": [
+        {
+          "title": "Not Bildirimi",
+          "body": "Öğrenciniz SAFA TUĞRA DALKÜREK için İNGİLİZCE dersinden yeni not girişi olmuştur. Detaylar için uygulamaya giriş yapınız. 12.12.2026"
+        },
         {
           "title": "Devamsızlık Bildirimi",
           "body": "Öğrencimiz SAFA TUĞRA DALKÜREK, 24/11/2026 Tarihinde Tam Gün devamsızlık yapmıştır. Öğrencinizin toplam 3 Gün Özürlü, 8 Gün Özürsüz devamsızlığı mevcuttur. 24.11.2026"
