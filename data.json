@@ -1,14 +1,17 @@
 {
   "meta": {
-    "version": 10,
-    "updatedAt": "2026-11-26T08:06:21.130Z",
+    "version": 11,
+    "updatedAt": "2026-12-12T19:32:24.884Z",
     "forceReloadAt": 1795675123005,
     "display": {
       "fullBleed": true,
       "zoom": 135,
       "width": 100,
       "sidePadding": 8
-    }
+    },
+    "safaNov24Synced": true,
+    "safaSchedule1911Synced": true,
+    "syncV7Applied": true
   },
   "students": {
     "safa": {
@@ -50,7 +53,7 @@
         }
       ],
       "grades": {
-        "term1Average": "97.1429",
+        "term1Average": "83.3214",
         "term2Average": "0.0000",
         "term1": [
           {
@@ -142,24 +145,24 @@
             "rows": [
               {
                 "label": "Sınav",
-                "s1": "100",
+                "s1": "52",
                 "s2": "",
                 "s3": ""
               }
             ],
-            "score": "100"
+            "score": "52"
           },
           {
             "course": "Seçmeli Kimya (4 Saat)",
             "rows": [
               {
                 "label": "Sınav",
-                "s1": "95",
+                "s1": "79",
                 "s2": "",
                 "s3": ""
               }
             ],
-            "score": "95"
+            "score": "79"
           },
           {
             "course": "Seçmeli Matematik (6 Saat)",
@@ -190,32 +193,39 @@
             "rows": [
               {
                 "label": "Sınav",
-                "s1": "100",
+                "s1": "65",
                 "s2": "",
                 "s3": ""
               }
             ],
-            "score": "100"
+            "score": "65"
           },
           {
             "course": "Türk Dili Ve Edebiyatı (5 Saat)",
             "rows": [
               {
                 "label": "Sınav",
-                "s1": "100",
+                "s1": "68,45",
                 "s2": "",
                 "s3": ""
               }
             ],
-            "score": "100"
+            "score": "68.45"
           }
         ],
         "term2": []
       },
       "attendance": {
         "excused": "3 Gün",
-        "unexcused": "7 Gün",
+        "unexcused": "8 Gün",
         "records": [
+          {
+            "iso": "2026-11-24",
+            "date": "24 Kasım 2026 Salı",
+            "day": "",
+            "wrapDay": false,
+            "status": "Tam Gün"
+          },
           {
             "iso": "2026-11-13",
             "date": "13 Kasım 2026",
